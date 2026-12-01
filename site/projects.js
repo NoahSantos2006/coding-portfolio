@@ -18,12 +18,12 @@ const projects = [
     }
   },
   {
-    id: 'locks', name: 'LinguiniLocks',
+    id: 'locks', name: 'Linguini Locks',
     description: 'Forecasts for basketball and tennis, refreshed automatically.',
     rarity: 'Epic', date: 'Nov 2026 – present',
     tags: ['Python', 'XGBoost', 'scikit-learn', 'SQLite', 'Cloudflare Pages'],
     details: [
-      'Forecasts NBA games and player props, NCAA men’s basketball, and ATP/WTA tennis.',
+      'Forecasts NBA games and player props',
       'Calibrates the models and evaluates them with walk-forward testing.',
       'Automates forecast refreshes and deployment to the public site.'
     ],
