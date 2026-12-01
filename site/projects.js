@@ -19,7 +19,7 @@ const projects = [
   },
   {
     id: 'locks', name: 'Linguini Locks',
-    description: 'Forecasts for basketball and tennis, refreshed automatically.',
+    description: 'Forecasts for NBA, refreshed automatically.',
     rarity: 'Epic', date: 'Nov 2026 – present',
     tags: ['Python', 'XGBoost', 'scikit-learn', 'SQLite', 'Cloudflare Pages'],
     details: [
